@@ -1,0 +1,25 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        Inria: ['Inria Sans'],
+        Mono: ['Roboto Mono'],
+        Condensed: ['Roboto Condensed'],
+        Inter: ['Inter'],
+        Roboto: ['Roboto'],
+    },
+    colors: {
+        primary: "#074E73",
+      },
+    },
+  },
+  plugins: [
+    //  require('tailwind-scrollbar'),
+  ],
+};
